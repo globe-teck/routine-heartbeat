@@ -39,6 +39,12 @@ flowchart LR
 
 ## Quick start
 
+This repo is a Python 3.10+ standard-library checker for scheduled routines that
+went quiet. It compares an expected-fires registry with the heartbeat file each
+routine writes when it runs, then prints OK, STALE, or ERROR. Clone the repo and
+run the check below against the example registry and heartbeats. No packages to
+install; the `--now` flag freezes the clock so the sample output stays the same.
+
 ```bash
 git clone https://github.com/globe-teck/routine-heartbeat
 cd routine-heartbeat
